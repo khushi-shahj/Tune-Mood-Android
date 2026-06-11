@@ -8,9 +8,11 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.cardview.widget.CardView;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
+import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.tunemood.app.R;
 import java.lang.NullPointerException;
 import java.lang.Override;
@@ -21,16 +23,30 @@ public final class ActivityPlaylistBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
+  public final BottomNavigationView bottomNavigation;
+
+  @NonNull
+  public final CardView emptyStateCard;
+
+  @NonNull
   public final RecyclerView rvPlaylist;
 
   @NonNull
   public final TextView tvEmptyPlaylist;
 
-  private ActivityPlaylistBinding(@NonNull LinearLayout rootView, @NonNull RecyclerView rvPlaylist,
-      @NonNull TextView tvEmptyPlaylist) {
+  @NonNull
+  public final TextView tvSongCount;
+
+  private ActivityPlaylistBinding(@NonNull LinearLayout rootView,
+      @NonNull BottomNavigationView bottomNavigation, @NonNull CardView emptyStateCard,
+      @NonNull RecyclerView rvPlaylist, @NonNull TextView tvEmptyPlaylist,
+      @NonNull TextView tvSongCount) {
     this.rootView = rootView;
+    this.bottomNavigation = bottomNavigation;
+    this.emptyStateCard = emptyStateCard;
     this.rvPlaylist = rvPlaylist;
     this.tvEmptyPlaylist = tvEmptyPlaylist;
+    this.tvSongCount = tvSongCount;
   }
 
   @Override
@@ -60,6 +76,18 @@ public final class ActivityPlaylistBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.bottomNavigation;
+      BottomNavigationView bottomNavigation = ViewBindings.findChildViewById(rootView, id);
+      if (bottomNavigation == null) {
+        break missingId;
+      }
+
+      id = R.id.emptyStateCard;
+      CardView emptyStateCard = ViewBindings.findChildViewById(rootView, id);
+      if (emptyStateCard == null) {
+        break missingId;
+      }
+
       id = R.id.rvPlaylist;
       RecyclerView rvPlaylist = ViewBindings.findChildViewById(rootView, id);
       if (rvPlaylist == null) {
@@ -72,7 +100,14 @@ public final class ActivityPlaylistBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityPlaylistBinding((LinearLayout) rootView, rvPlaylist, tvEmptyPlaylist);
+      id = R.id.tvSongCount;
+      TextView tvSongCount = ViewBindings.findChildViewById(rootView, id);
+      if (tvSongCount == null) {
+        break missingId;
+      }
+
+      return new ActivityPlaylistBinding((LinearLayout) rootView, bottomNavigation, emptyStateCard,
+          rvPlaylist, tvEmptyPlaylist, tvSongCount);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

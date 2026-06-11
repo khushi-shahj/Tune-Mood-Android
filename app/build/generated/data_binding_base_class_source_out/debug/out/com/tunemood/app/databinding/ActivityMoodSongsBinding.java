@@ -11,9 +11,11 @@ import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.appcompat.widget.SearchView;
+import androidx.cardview.widget.CardView;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
+import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.android.material.progressindicator.LinearProgressIndicator;
 import com.tunemood.app.R;
 import java.lang.NullPointerException;
@@ -25,6 +27,9 @@ public final class ActivityMoodSongsBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
+  public final BottomNavigationView bottomNavigation;
+
+  @NonNull
   public final Button btnPlayPause;
 
   @NonNull
@@ -34,7 +39,7 @@ public final class ActivityMoodSongsBinding implements ViewBinding {
   public final LinearProgressIndicator miniPlayerProgress;
 
   @NonNull
-  public final LinearLayout playerControlPanel;
+  public final CardView playerControlPanel;
 
   @NonNull
   public final RecyclerView rvSongs;
@@ -51,12 +56,14 @@ public final class ActivityMoodSongsBinding implements ViewBinding {
   @NonNull
   public final TextView tvNowPlaying;
 
-  private ActivityMoodSongsBinding(@NonNull LinearLayout rootView, @NonNull Button btnPlayPause,
+  private ActivityMoodSongsBinding(@NonNull LinearLayout rootView,
+      @NonNull BottomNavigationView bottomNavigation, @NonNull Button btnPlayPause,
       @NonNull ImageView ivNowPlayingArtwork, @NonNull LinearProgressIndicator miniPlayerProgress,
-      @NonNull LinearLayout playerControlPanel, @NonNull RecyclerView rvSongs,
+      @NonNull CardView playerControlPanel, @NonNull RecyclerView rvSongs,
       @NonNull SearchView searchView, @NonNull TextView tvArtist, @NonNull TextView tvMoodTitle,
       @NonNull TextView tvNowPlaying) {
     this.rootView = rootView;
+    this.bottomNavigation = bottomNavigation;
     this.btnPlayPause = btnPlayPause;
     this.ivNowPlayingArtwork = ivNowPlayingArtwork;
     this.miniPlayerProgress = miniPlayerProgress;
@@ -95,6 +102,12 @@ public final class ActivityMoodSongsBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.bottomNavigation;
+      BottomNavigationView bottomNavigation = ViewBindings.findChildViewById(rootView, id);
+      if (bottomNavigation == null) {
+        break missingId;
+      }
+
       id = R.id.btnPlayPause;
       Button btnPlayPause = ViewBindings.findChildViewById(rootView, id);
       if (btnPlayPause == null) {
@@ -114,7 +127,7 @@ public final class ActivityMoodSongsBinding implements ViewBinding {
       }
 
       id = R.id.playerControlPanel;
-      LinearLayout playerControlPanel = ViewBindings.findChildViewById(rootView, id);
+      CardView playerControlPanel = ViewBindings.findChildViewById(rootView, id);
       if (playerControlPanel == null) {
         break missingId;
       }
@@ -149,7 +162,7 @@ public final class ActivityMoodSongsBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityMoodSongsBinding((LinearLayout) rootView, btnPlayPause,
+      return new ActivityMoodSongsBinding((LinearLayout) rootView, bottomNavigation, btnPlayPause,
           ivNowPlayingArtwork, miniPlayerProgress, playerControlPanel, rvSongs, searchView,
           tvArtist, tvMoodTitle, tvNowPlaying);
     }

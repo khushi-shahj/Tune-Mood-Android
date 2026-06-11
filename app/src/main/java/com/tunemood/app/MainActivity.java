@@ -37,13 +37,13 @@ public class MainActivity extends AppCompatActivity {
         List<Mood> moods = new ArrayList<>();
 
         moods.add(new Mood("Happy", "https://images.unsplash.com/photo-1533738363-b7f9aef128ce?w=400"));
-        moods.add(new Mood("Sad", "https://images.unsplash.com/photo-1516589174184-c6848463ec71?w=400"));
-        moods.add(new Mood("Energetic", "https://images.unsplash.com/photo-1535131749006-b7f54c99212d?w=400"));
+        moods.add(new Mood("Sad", "https://images.unsplash.com/photo-1517457373958-b7bdd4587205?w=800"));
+        moods.add(new Mood("Energetic", "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?w=800"));
         moods.add(new Mood("Chill", "https://images.unsplash.com/photo-1499364615650-ec38552f4f34?w=400"));
         moods.add(new Mood("Romantic", "https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?w=400"));
         moods.add(new Mood("Focus", "https://images.unsplash.com/photo-1484417894907-623942c8ee29?w=400"));
-        moods.add(new Mood("Sleepy", "https://images.unsplash.com/photo-1511295742364-903170ca24ce?w=400"));
-        moods.add(new Mood("Angry", "https://images.unsplash.com/photo-1584839083833-99df0280f339?w=400"));
+        moods.add(new Mood("Sleepy", "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800"));
+        moods.add(new Mood("Angry", "https://images.unsplash.com/photo-1519834785169-98be25ec3f84?w=800"));
 
         moodAdapter = new MoodAdapter(moods, mood -> {
             saveMoodHistory(mood.getName());

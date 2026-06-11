@@ -5,6 +5,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageView;
 import android.widget.TextView;
+import android.graphics.Color;
 
 import androidx.annotation.NonNull;
 import androidx.recyclerview.widget.RecyclerView;
@@ -70,41 +71,65 @@ public class MoodAdapter extends RecyclerView.Adapter<MoodAdapter.MoodViewHolder
             case "Happy":
                 holder.tvMoodEmoji.setText("😊");
                 holder.tvMoodSubtitle.setText("Sunshine & smiles");
+                holder.moodOverlay.setBackgroundColor(
+                        Color.parseColor("#55FBBF24")
+                );
                 break;
 
             case "Sad":
                 holder.tvMoodEmoji.setText("😢");
                 holder.tvMoodSubtitle.setText("Slow & reflective");
+                holder.moodOverlay.setBackgroundColor(
+                        Color.parseColor("#553B82F6")
+                );
                 break;
 
             case "Energetic":
                 holder.tvMoodEmoji.setText("⚡");
                 holder.tvMoodSubtitle.setText("Pump it up");
+                holder.moodOverlay.setBackgroundColor(
+                        Color.parseColor("#55F97316")
+                );
                 break;
 
             case "Chill":
                 holder.tvMoodEmoji.setText("🌊");
                 holder.tvMoodSubtitle.setText("Laid back vibes");
+                holder.moodOverlay.setBackgroundColor(
+                        Color.parseColor("#5506B6D4")
+                );
                 break;
 
             case "Romantic":
                 holder.tvMoodEmoji.setText("💕");
                 holder.tvMoodSubtitle.setText("Feel the love");
+                holder.moodOverlay.setBackgroundColor(
+                        Color.parseColor("#55EC4899")
+                );
                 break;
 
             case "Focus":
                 holder.tvMoodEmoji.setText("🎯");
                 holder.tvMoodSubtitle.setText("Deep work mode");
+                holder.moodOverlay.setBackgroundColor(
+                        Color.parseColor("#5510B981")
+                );
                 break;
 
             case "Sleepy":
                 holder.tvMoodEmoji.setText("🌙");
                 holder.tvMoodSubtitle.setText("Drift away");
+                holder.moodOverlay.setBackgroundColor(
+                        Color.parseColor("#558B5CF6")
+                );
                 break;
 
             case "Angry":
                 holder.tvMoodEmoji.setText("🔥");
                 holder.tvMoodSubtitle.setText("Let it out");
+                holder.moodOverlay.setBackgroundColor(
+                        Color.parseColor("#55EF4444")
+                );
                 break;
         }
 
@@ -125,6 +150,8 @@ public class MoodAdapter extends RecyclerView.Adapter<MoodAdapter.MoodViewHolder
         TextView tvMoodEmoji;
         TextView tvMoodSubtitle;
         ImageView ivMoodImage;
+        View moodOverlay;
+
 
         public MoodViewHolder(
                 @NonNull View itemView
@@ -149,6 +176,11 @@ public class MoodAdapter extends RecyclerView.Adapter<MoodAdapter.MoodViewHolder
             ivMoodImage =
                     itemView.findViewById(
                             R.id.ivMoodImage
+                    );
+
+            moodOverlay =
+                    itemView.findViewById(
+                            R.id.moodOverlay
                     );
         }
     }

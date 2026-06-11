@@ -11,6 +11,7 @@ import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
+import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.tunemood.app.R;
 import java.lang.NullPointerException;
 import java.lang.Override;
@@ -21,7 +22,13 @@ public final class ActivityProfileBinding implements ViewBinding {
   private final LinearLayout rootView;
 
   @NonNull
+  public final BottomNavigationView bottomNavigation;
+
+  @NonNull
   public final Button btnLogout;
+
+  @NonNull
+  public final TextView tvAvatar;
 
   @NonNull
   public final TextView tvEmail;
@@ -32,10 +39,14 @@ public final class ActivityProfileBinding implements ViewBinding {
   @NonNull
   public final TextView tvSavedSongs;
 
-  private ActivityProfileBinding(@NonNull LinearLayout rootView, @NonNull Button btnLogout,
-      @NonNull TextView tvEmail, @NonNull TextView tvMoodHistory, @NonNull TextView tvSavedSongs) {
+  private ActivityProfileBinding(@NonNull LinearLayout rootView,
+      @NonNull BottomNavigationView bottomNavigation, @NonNull Button btnLogout,
+      @NonNull TextView tvAvatar, @NonNull TextView tvEmail, @NonNull TextView tvMoodHistory,
+      @NonNull TextView tvSavedSongs) {
     this.rootView = rootView;
+    this.bottomNavigation = bottomNavigation;
     this.btnLogout = btnLogout;
+    this.tvAvatar = tvAvatar;
     this.tvEmail = tvEmail;
     this.tvMoodHistory = tvMoodHistory;
     this.tvSavedSongs = tvSavedSongs;
@@ -68,9 +79,21 @@ public final class ActivityProfileBinding implements ViewBinding {
     // This is done to optimize the compiled bytecode for size and performance.
     int id;
     missingId: {
+      id = R.id.bottomNavigation;
+      BottomNavigationView bottomNavigation = ViewBindings.findChildViewById(rootView, id);
+      if (bottomNavigation == null) {
+        break missingId;
+      }
+
       id = R.id.btnLogout;
       Button btnLogout = ViewBindings.findChildViewById(rootView, id);
       if (btnLogout == null) {
+        break missingId;
+      }
+
+      id = R.id.tvAvatar;
+      TextView tvAvatar = ViewBindings.findChildViewById(rootView, id);
+      if (tvAvatar == null) {
         break missingId;
       }
 
@@ -92,8 +115,8 @@ public final class ActivityProfileBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ActivityProfileBinding((LinearLayout) rootView, btnLogout, tvEmail, tvMoodHistory,
-          tvSavedSongs);
+      return new ActivityProfileBinding((LinearLayout) rootView, bottomNavigation, btnLogout,
+          tvAvatar, tvEmail, tvMoodHistory, tvSavedSongs);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

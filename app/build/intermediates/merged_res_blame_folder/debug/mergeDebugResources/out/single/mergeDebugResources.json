@@ -8,12 +8,12 @@
         "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
     },
     {
-        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\layout_activity_mood_songs.xml.flat",
-        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\activity_mood_songs.xml"
-    },
-    {
         "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\layout_item_mood.xml.flat",
         "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\item_mood.xml"
+    },
+    {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\layout_activity_mood_songs.xml.flat",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\activity_mood_songs.xml"
     },
     {
         "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\drawable_ic_launcher_foreground.xml.flat",
@@ -24,6 +24,10 @@
         "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\mipmap-anydpi-v26\\ic_launcher.xml"
     },
     {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\drawable_ic_home.xml.flat",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\drawable\\ic_home.xml"
+    },
+    {
         "merged": "com.tunemood.app-debug-42:/layout_item_song.xml.flat",
         "source": "com.tunemood.app-main-44:/layout/item_song.xml"
     },
@@ -32,28 +36,16 @@
         "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\item_playlist_song.xml"
     },
     {
-        "merged": "com.tunemood.app-debug-42:/menu_bottom_nav_menu.xml.flat",
-        "source": "com.tunemood.app-main-44:/menu/bottom_nav_menu.xml"
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\drawable_ic_profile.xml.flat",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\drawable\\ic_profile.xml"
     },
     {
         "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\xml_data_extraction_rules.xml.flat",
         "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\xml\\data_extraction_rules.xml"
     },
     {
-        "merged": "com.tunemood.app-debug-42:/layout_item_mood.xml.flat",
-        "source": "com.tunemood.app-main-44:/layout/item_mood.xml"
-    },
-    {
         "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\layout_activity_profile.xml.flat",
         "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\activity_profile.xml"
-    },
-    {
-        "merged": "com.tunemood.app-debug-42:/layout_activity_main.xml.flat",
-        "source": "com.tunemood.app-main-44:/layout/activity_main.xml"
-    },
-    {
-        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\layout_item_song.xml.flat",
-        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\item_song.xml"
     },
     {
         "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\menu_bottom_nav_menu.xml.flat",
@@ -64,8 +56,16 @@
         "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\activity_main.xml"
     },
     {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\layout_item_song.xml.flat",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\item_song.xml"
+    },
+    {
         "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\layout_activity_playlist.xml.flat",
         "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\activity_playlist.xml"
+    },
+    {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\drawable_ic_favorite.xml.flat",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\drawable\\ic_favorite.xml"
     },
     {
         "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-debug-42:\\xml_backup_rules.xml.flat",

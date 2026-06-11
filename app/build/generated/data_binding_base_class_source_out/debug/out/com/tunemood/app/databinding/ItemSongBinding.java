@@ -6,10 +6,10 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageButton;
 import android.widget.ImageView;
-import android.widget.LinearLayout;
 import android.widget.TextView;
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
+import androidx.cardview.widget.CardView;
 import androidx.viewbinding.ViewBinding;
 import androidx.viewbinding.ViewBindings;
 import com.tunemood.app.R;
@@ -19,7 +19,7 @@ import java.lang.String;
 
 public final class ItemSongBinding implements ViewBinding {
   @NonNull
-  private final LinearLayout rootView;
+  private final CardView rootView;
 
   @NonNull
   public final ImageButton btnSaveSong;
@@ -33,7 +33,7 @@ public final class ItemSongBinding implements ViewBinding {
   @NonNull
   public final TextView tvSongTitle;
 
-  private ItemSongBinding(@NonNull LinearLayout rootView, @NonNull ImageButton btnSaveSong,
+  private ItemSongBinding(@NonNull CardView rootView, @NonNull ImageButton btnSaveSong,
       @NonNull ImageView ivArtwork, @NonNull TextView tvArtistName, @NonNull TextView tvSongTitle) {
     this.rootView = rootView;
     this.btnSaveSong = btnSaveSong;
@@ -44,7 +44,7 @@ public final class ItemSongBinding implements ViewBinding {
 
   @Override
   @NonNull
-  public LinearLayout getRoot() {
+  public CardView getRoot() {
     return rootView;
   }
 
@@ -93,7 +93,7 @@ public final class ItemSongBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ItemSongBinding((LinearLayout) rootView, btnSaveSong, ivArtwork, tvArtistName,
+      return new ItemSongBinding((CardView) rootView, btnSaveSong, ivArtwork, tvArtistName,
           tvSongTitle);
     }
     String missingId = rootView.getResources().getResourceName(id);

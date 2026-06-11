@@ -3189,6 +3189,8 @@ int drawable googleg_standard_color_18 0x7f0800e9
 int drawable ic_arrow_back_black_24 0x7f0800ea
 int drawable ic_clear_black_24 0x7f0800eb
 int drawable ic_clock_black_24dp 0x7f0800ec
+int drawable ic_favorite 0x7f08014a
+int drawable ic_home 0x7f08014b
 int drawable ic_keyboard_black_24dp 0x7f0800ed
 int drawable ic_launcher_foreground 0x7f0800ee
 int drawable ic_m3_chip_check 0x7f0800ef
@@ -3198,6 +3200,7 @@ int drawable ic_mtrl_checked_circle 0x7f0800f2
 int drawable ic_mtrl_chip_checked_black 0x7f0800f3
 int drawable ic_mtrl_chip_checked_circle 0x7f0800f4
 int drawable ic_mtrl_chip_close_circle 0x7f0800f5
+int drawable ic_profile 0x7f08014c
 int drawable ic_search_black_24 0x7f0800f6
 int drawable m3_avd_hide_password 0x7f0800f7
 int drawable m3_avd_show_password 0x7f0800f8
@@ -3479,6 +3482,7 @@ int id edge 0x7f0a00bd
 int id edit_query 0x7f0a00be
 int id elastic 0x7f0a00bf
 int id embed 0x7f0a00c0
+int id emptyStateCard 0x7f0a026d
 int id end 0x7f0a00c1
 int id endToStart 0x7f0a00c2
 int id end_padder 0x7f0a00c3
@@ -3645,6 +3649,7 @@ int id month_navigation_fragment_toggle 0x7f0a0162
 int id month_navigation_next 0x7f0a0163
 int id month_navigation_previous 0x7f0a0164
 int id month_title 0x7f0a0165
+int id moodOverlay 0x7f0a0270
 int id motion_base 0x7f0a0166
 int id mtrl_anchor_parent 0x7f0a0167
 int id mtrl_calendar_day_selector_frame 0x7f0a0168
@@ -3861,6 +3866,7 @@ int id transition_transform 0x7f0a0239
 int id triangle 0x7f0a023a
 int id tvArtist 0x7f0a023b
 int id tvArtistName 0x7f0a023c
+int id tvAvatar 0x7f0a026e
 int id tvCurrentTime 0x7f0a023d
 int id tvEmail 0x7f0a0267
 int id tvEmptyPlaylist 0x7f0a0263
@@ -3875,6 +3881,7 @@ int id tvPlayerSongTitle 0x7f0a0242
 int id tvPlaylistArtist 0x7f0a0264
 int id tvPlaylistTitle 0x7f0a0265
 int id tvSavedSongs 0x7f0a0269
+int id tvSongCount 0x7f0a026f
 int id tvSongTitle 0x7f0a0243
 int id tvTotalTime 0x7f0a0244
 int id unchecked 0x7f0a0245

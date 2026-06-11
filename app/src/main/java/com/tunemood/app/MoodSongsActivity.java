@@ -21,6 +21,7 @@ import androidx.media3.common.Player;
 import androidx.media3.session.MediaController;
 import androidx.media3.session.SessionToken;
 
+import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.common.util.concurrent.ListenableFuture;
 import com.google.common.util.concurrent.MoreExecutors;
 import com.tunemood.app.model.Song;
@@ -61,13 +62,87 @@ public class MoodSongsActivity extends AppCompatActivity {
 
         tvMoodTitle = findViewById(R.id.tvMoodTitle);
         rvSongs = findViewById(R.id.rvSongs);
+
         searchView = findViewById(R.id.searchView);
+        android.widget.EditText searchText =
+                searchView.findViewById(
+                        androidx.appcompat.R.id.search_src_text
+                );
+
+        searchText.setTextColor(
+                android.graphics.Color.WHITE
+        );
+
+        searchText.setHintTextColor(
+                android.graphics.Color.parseColor("#9CA3AF")
+        );
+
+        searchText.setHighlightColor(
+                android.graphics.Color.WHITE
+        );
+
+        android.widget.ImageView searchIcon =
+                searchView.findViewById(
+                        androidx.appcompat.R.id.search_mag_icon
+                );
+
+        searchIcon.setColorFilter(
+                android.graphics.Color.WHITE
+        );
+
         playerControlPanel = findViewById(R.id.playerControlPanel);
         tvNowPlaying = findViewById(R.id.tvNowPlaying);
         tvArtist = findViewById(R.id.tvArtist);
         ivNowPlayingArtwork = findViewById(R.id.ivNowPlayingArtwork);
         miniPlayerProgress = findViewById(R.id.miniPlayerProgress);
         btnPlayPause = findViewById(R.id.btnPlayPause);
+        BottomNavigationView bottomNav =
+                findViewById(R.id.bottomNavigation);
+
+        bottomNav.setSelectedItemId(R.id.nav_home);
+
+        bottomNav.setOnItemSelectedListener(item -> {
+
+            int id = item.getItemId();
+
+            if (id == R.id.nav_home) {
+
+                startActivity(
+                        new Intent(
+                                MoodSongsActivity.this,
+                                MainActivity.class
+                        )
+                );
+
+                return true;
+            }
+
+            if (id == R.id.nav_playlist) {
+
+                startActivity(
+                        new Intent(
+                                MoodSongsActivity.this,
+                                PlaylistActivity.class
+                        )
+                );
+
+                return true;
+            }
+
+            if (id == R.id.nav_profile) {
+
+                startActivity(
+                        new Intent(
+                                MoodSongsActivity.this,
+                                ProfileActivity.class
+                        )
+                );
+
+                return true;
+            }
+
+            return false;
+        });
 
         tvMoodTitle.setText(mood + " Songs");
 
@@ -178,6 +253,7 @@ public class MoodSongsActivity extends AppCompatActivity {
                 }
         );
         rvSongs.setLayoutManager(new LinearLayoutManager(this));
+        rvSongs.setNestedScrollingEnabled(true);
         rvSongs.setAdapter(songAdapter);
     }
 

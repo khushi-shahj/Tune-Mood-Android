@@ -1,7 +1,10 @@
 R_DEF: Internal format may change without notice
 local
 color ic_launcher_background
+drawable ic_favorite
+drawable ic_home
 drawable ic_launcher_foreground
+drawable ic_profile
 id bottomNavigation
 id btnBack
 id btnBigPlayPause
@@ -14,6 +17,7 @@ id btnSaveSong
 id btnSkipNext
 id btnSkipPrevious
 id cvAlbumArt
+id emptyStateCard
 id etEmail
 id etPassword
 id ivArtwork
@@ -22,6 +26,7 @@ id ivMoodImage
 id ivNowPlayingArtwork
 id ivPlaylistArtwork
 id miniPlayerProgress
+id moodOverlay
 id nav_home
 id nav_playlist
 id nav_profile
@@ -34,6 +39,7 @@ id searchView
 id timeLayout
 id tvArtist
 id tvArtistName
+id tvAvatar
 id tvCurrentTime
 id tvEmail
 id tvEmptyPlaylist
@@ -48,6 +54,7 @@ id tvPlayerSongTitle
 id tvPlaylistArtist
 id tvPlaylistTitle
 id tvSavedSongs
+id tvSongCount
 id tvSongTitle
 id tvTotalTime
 layout activity_login

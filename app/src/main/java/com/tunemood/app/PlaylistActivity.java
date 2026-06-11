@@ -1,5 +1,6 @@
 package com.tunemood.app;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.TextView;
@@ -10,6 +11,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 
+import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.firebase.auth.FirebaseAuth;
 import com.google.firebase.firestore.FirebaseFirestore;
 import com.google.firebase.firestore.QueryDocumentSnapshot;
@@ -22,6 +24,8 @@ public class PlaylistActivity extends AppCompatActivity {
 
     private RecyclerView rvPlaylist;
     private TextView tvEmptyPlaylist;
+    private TextView tvSongCount;
+    private View emptyStateCard;
 
     private FirebaseFirestore db;
     private FirebaseAuth auth;
@@ -36,9 +40,43 @@ public class PlaylistActivity extends AppCompatActivity {
 
         rvPlaylist = findViewById(R.id.rvPlaylist);
         tvEmptyPlaylist = findViewById(R.id.tvEmptyPlaylist);
+        tvSongCount = findViewById(R.id.tvSongCount);
+        emptyStateCard = findViewById(R.id.emptyStateCard);
 
         db = FirebaseFirestore.getInstance();
         auth = FirebaseAuth.getInstance();
+
+        BottomNavigationView bottomNav =
+                findViewById(R.id.bottomNavigation);
+
+        bottomNav.setSelectedItemId(R.id.nav_playlist);
+
+        bottomNav.setOnItemSelectedListener(item -> {
+
+            int id = item.getItemId();
+
+            if (id == R.id.nav_home) {
+                startActivity(
+                        new Intent(
+                                PlaylistActivity.this,
+                                MainActivity.class
+                        )
+                );
+                return true;
+            }
+
+            if (id == R.id.nav_profile) {
+                startActivity(
+                        new Intent(
+                                PlaylistActivity.this,
+                                ProfileActivity.class
+                        )
+                );
+                return true;
+            }
+
+            return id == R.id.nav_playlist;
+        });
 
         adapter = new PlaylistAdapter(
                 playlistSongs,
@@ -48,7 +86,7 @@ public class PlaylistActivity extends AppCompatActivity {
                     public void onSongClick(Song song) {
                         Toast.makeText(
                                 PlaylistActivity.this,
-                                "Playback integration coming next batch",
+                                song.title,
                                 Toast.LENGTH_SHORT
                         ).show();
                     }
@@ -85,43 +123,73 @@ public class PlaylistActivity extends AppCompatActivity {
                     for (QueryDocumentSnapshot doc :
                             queryDocumentSnapshots) {
 
-                        Song song = doc.toObject(Song.class);
+                        Song song =
+                                doc.toObject(Song.class);
+
                         playlistSongs.add(song);
                     }
 
                     adapter.notifyDataSetChanged();
 
-                    tvEmptyPlaylist.setVisibility(
-                            playlistSongs.isEmpty()
-                                    ? View.VISIBLE
-                                    : View.GONE
+                    tvSongCount.setText(
+                            playlistSongs.size() +
+                                    " songs saved"
                     );
+
+                    if (playlistSongs.isEmpty()) {
+
+                        emptyStateCard.setVisibility(
+                                View.VISIBLE
+                        );
+
+                        rvPlaylist.setVisibility(
+                                View.GONE
+                        );
+
+                    } else {
+
+                        emptyStateCard.setVisibility(
+                                View.GONE
+                        );
+
+                        rvPlaylist.setVisibility(
+                                View.VISIBLE
+                        );
+                    }
                 });
     }
 
-    private void removeSong(@NonNull Song song) {
+    private void removeSong(
+            @NonNull Song song
+    ) {
 
         if (auth.getCurrentUser() == null)
             return;
 
-        String uid = auth.getCurrentUser().getUid();
+        String uid =
+                auth.getCurrentUser().getUid();
 
         db.collection("users")
                 .document(uid)
                 .collection("playlist")
-                .whereEqualTo("url", song.url)
+                .whereEqualTo(
+                        "url",
+                        song.url
+                )
                 .get()
                 .addOnSuccessListener(querySnapshot -> {
 
-                    querySnapshot.getDocuments()
+                    querySnapshot
+                            .getDocuments()
                             .forEach(doc ->
-                                    doc.getReference().delete());
+                                    doc.getReference()
+                                            .delete());
 
                     loadPlaylist();
 
                     Toast.makeText(
                             this,
-                            "Removed from playlist",
+                            "Removed from Favorites",
                             Toast.LENGTH_SHORT
                     ).show();
                 });

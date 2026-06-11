@@ -24,6 +24,9 @@ public final class ItemMoodBinding implements ViewBinding {
   public final ImageView ivMoodImage;
 
   @NonNull
+  public final View moodOverlay;
+
+  @NonNull
   public final TextView tvMoodEmoji;
 
   @NonNull
@@ -33,10 +36,11 @@ public final class ItemMoodBinding implements ViewBinding {
   public final TextView tvMoodSubtitle;
 
   private ItemMoodBinding(@NonNull CardView rootView, @NonNull ImageView ivMoodImage,
-      @NonNull TextView tvMoodEmoji, @NonNull TextView tvMoodName,
+      @NonNull View moodOverlay, @NonNull TextView tvMoodEmoji, @NonNull TextView tvMoodName,
       @NonNull TextView tvMoodSubtitle) {
     this.rootView = rootView;
     this.ivMoodImage = ivMoodImage;
+    this.moodOverlay = moodOverlay;
     this.tvMoodEmoji = tvMoodEmoji;
     this.tvMoodName = tvMoodName;
     this.tvMoodSubtitle = tvMoodSubtitle;
@@ -75,6 +79,12 @@ public final class ItemMoodBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.moodOverlay;
+      View moodOverlay = ViewBindings.findChildViewById(rootView, id);
+      if (moodOverlay == null) {
+        break missingId;
+      }
+
       id = R.id.tvMoodEmoji;
       TextView tvMoodEmoji = ViewBindings.findChildViewById(rootView, id);
       if (tvMoodEmoji == null) {
@@ -93,8 +103,8 @@ public final class ItemMoodBinding implements ViewBinding {
         break missingId;
       }
 
-      return new ItemMoodBinding((CardView) rootView, ivMoodImage, tvMoodEmoji, tvMoodName,
-          tvMoodSubtitle);
+      return new ItemMoodBinding((CardView) rootView, ivMoodImage, moodOverlay, tvMoodEmoji,
+          tvMoodName, tvMoodSubtitle);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));
