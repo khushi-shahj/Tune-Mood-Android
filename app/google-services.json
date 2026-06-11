@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "650728187658",
+    "project_id": "tunemood-android-1202c",
+    "storage_bucket": "tunemood-android-1202c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:650728187658:android:c6d5666d430457991afcf3",
+        "android_client_info": {
+          "package_name": "com.tunemood.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzOJX9XLa2F0pFkdHBar221jga9J40HQY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

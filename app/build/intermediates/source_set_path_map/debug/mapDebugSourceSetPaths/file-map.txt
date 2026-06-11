@@ -1,0 +1,45 @@
+com.tunemood.app-lifecycle-runtime-2.6.1-0 C:\Users\khush\.gradle\caches\9.1.0\transforms\02676550b072ac14c5b2078e747cbeb4\workspace\transformed\lifecycle-runtime-2.6.1\res
+com.tunemood.app-lifecycle-livedata-2.6.1-1 C:\Users\khush\.gradle\caches\9.1.0\transforms\0a9d192b15d8b395688f8fc67ff8f0fc\workspace\transformed\lifecycle-livedata-2.6.1\res
+com.tunemood.app-annotation-experimental-1.3.1-2 C:\Users\khush\.gradle\caches\9.1.0\transforms\17bb7279ae87440df72de3227fd8f645\workspace\transformed\annotation-experimental-1.3.1\res
+com.tunemood.app-media3-ui-1.2.0-3 C:\Users\khush\.gradle\caches\9.1.0\transforms\210e2924d17387b380ee781a9de3de50\workspace\transformed\media3-ui-1.2.0\res
+com.tunemood.app-lifecycle-viewmodel-savedstate-2.6.1-4 C:\Users\khush\.gradle\caches\9.1.0\transforms\243310ebba00fa9839fb98b886d56eb5\workspace\transformed\lifecycle-viewmodel-savedstate-2.6.1\res
+com.tunemood.app-viewpager2-1.0.0-5 C:\Users\khush\.gradle\caches\9.1.0\transforms\2f64c00922d2fe2e79e8b14ec4a9e1e5\workspace\transformed\viewpager2-1.0.0\res
+com.tunemood.app-savedstate-1.2.1-6 C:\Users\khush\.gradle\caches\9.1.0\transforms\38adcab50ede2f23b5bedba6e7934008\workspace\transformed\savedstate-1.2.1\res
+com.tunemood.app-activity-1.8.0-7 C:\Users\khush\.gradle\caches\9.1.0\transforms\45e60b8fcda41a99716787bcd8fa0632\workspace\transformed\activity-1.8.0\res
+com.tunemood.app-glide-4.16.0-8 C:\Users\khush\.gradle\caches\9.1.0\transforms\47ca115660822a70b65c5d873a7c6ea1\workspace\transformed\glide-4.16.0\res
+com.tunemood.app-media3-exoplayer-1.2.0-9 C:\Users\khush\.gradle\caches\9.1.0\transforms\5afe343b44a608069f305a75d2ee4aa4\workspace\transformed\media3-exoplayer-1.2.0\res
+com.tunemood.app-coordinatorlayout-1.1.0-10 C:\Users\khush\.gradle\caches\9.1.0\transforms\5bc4d6fc60651de7898f750a089037cc\workspace\transformed\coordinatorlayout-1.1.0\res
+com.tunemood.app-firebase-common-20.4.2-11 C:\Users\khush\.gradle\caches\9.1.0\transforms\7810cbc7557823e7d14369dd12ee0efb\workspace\transformed\firebase-common-20.4.2\res
+com.tunemood.app-startup-runtime-1.1.1-12 C:\Users\khush\.gradle\caches\9.1.0\transforms\7e1133fb3036e43bbc259d4191b04cbe\workspace\transformed\startup-runtime-1.1.1\res
+com.tunemood.app-recyclerview-1.3.0-13 C:\Users\khush\.gradle\caches\9.1.0\transforms\80171f4379c3506b3730cfe7f4fda4cd\workspace\transformed\recyclerview-1.3.0\res
+com.tunemood.app-emoji2-1.2.0-14 C:\Users\khush\.gradle\caches\9.1.0\transforms\8131b3d275ee647eb645d9162df180a7\workspace\transformed\emoji2-1.2.0\res
+com.tunemood.app-media-1.6.0-15 C:\Users\khush\.gradle\caches\9.1.0\transforms\83c6840c2c7108b7de3d4ecea942ecb4\workspace\transformed\media-1.6.0\res
+com.tunemood.app-lifecycle-viewmodel-2.6.1-16 C:\Users\khush\.gradle\caches\9.1.0\transforms\83ed06ed5fc7bbb15804ecaaac048b93\workspace\transformed\lifecycle-viewmodel-2.6.1\res
+com.tunemood.app-drawerlayout-1.1.1-17 C:\Users\khush\.gradle\caches\9.1.0\transforms\8534db0c8641a887f2b7fef93654c9e6\workspace\transformed\drawerlayout-1.1.1\res
+com.tunemood.app-cardview-1.0.0-18 C:\Users\khush\.gradle\caches\9.1.0\transforms\87c8db716da79925e36de27e8170f776\workspace\transformed\cardview-1.0.0\res
+com.tunemood.app-core-runtime-2.2.0-19 C:\Users\khush\.gradle\caches\9.1.0\transforms\8e4d9f14d6d473be201905978b70c38d\workspace\transformed\core-runtime-2.2.0\res
+com.tunemood.app-emoji2-views-helper-1.2.0-20 C:\Users\khush\.gradle\caches\9.1.0\transforms\94fe6b47abcd3b2cf3bbd4c2f289672d\workspace\transformed\emoji2-views-helper-1.2.0\res
+com.tunemood.app-play-services-basement-18.1.0-21 C:\Users\khush\.gradle\caches\9.1.0\transforms\9e196d82241b06982623a61b82b37a53\workspace\transformed\play-services-basement-18.1.0\res
+com.tunemood.app-profileinstaller-1.3.0-22 C:\Users\khush\.gradle\caches\9.1.0\transforms\a571998317c5ad86271d53effe72dda5\workspace\transformed\profileinstaller-1.3.0\res
+com.tunemood.app-play-services-base-18.0.1-23 C:\Users\khush\.gradle\caches\9.1.0\transforms\b5658d05fe9ed853fa13908d0a62f27f\workspace\transformed\play-services-base-18.0.1\res
+com.tunemood.app-material-1.11.0-24 C:\Users\khush\.gradle\caches\9.1.0\transforms\b8bd9aa7a7e1b4c80362e268cfa05e69\workspace\transformed\material-1.11.0\res
+com.tunemood.app-lifecycle-livedata-core-2.6.1-25 C:\Users\khush\.gradle\caches\9.1.0\transforms\ba46a920bd236efb7d078407b2843a48\workspace\transformed\lifecycle-livedata-core-2.6.1\res
+com.tunemood.app-core-1.9.0-26 C:\Users\khush\.gradle\caches\9.1.0\transforms\bd755e9d208e867430f912124b5e18dd\workspace\transformed\core-1.9.0\res
+com.tunemood.app-media3-session-1.2.0-27 C:\Users\khush\.gradle\caches\9.1.0\transforms\be1a295ee9e3f818ef32286627afef32\workspace\transformed\media3-session-1.2.0\res
+com.tunemood.app-core-ktx-1.9.0-28 C:\Users\khush\.gradle\caches\9.1.0\transforms\c3a92f60fcdeff2dfed8300bbca719ff\workspace\transformed\core-ktx-1.9.0\res
+com.tunemood.app-constraintlayout-2.1.4-29 C:\Users\khush\.gradle\caches\9.1.0\transforms\c5c9185762f2080597db369c38083079\workspace\transformed\constraintlayout-2.1.4\res
+com.tunemood.app-appcompat-1.6.1-30 C:\Users\khush\.gradle\caches\9.1.0\transforms\cb84c04eb9e1a73bff0586cde6633a3d\workspace\transformed\appcompat-1.6.1\res
+com.tunemood.app-fragment-1.3.6-31 C:\Users\khush\.gradle\caches\9.1.0\transforms\d6e33a10ce5cc18e6d3ea81ba83349ee\workspace\transformed\fragment-1.3.6\res
+com.tunemood.app-appcompat-resources-1.6.1-32 C:\Users\khush\.gradle\caches\9.1.0\transforms\d8a8d41fe040170e4ad2721e1983e853\workspace\transformed\appcompat-resources-1.6.1\res
+com.tunemood.app-lifecycle-process-2.6.1-33 C:\Users\khush\.gradle\caches\9.1.0\transforms\e0ba0b34f7e37b29967a33c1daa54fec\workspace\transformed\lifecycle-process-2.6.1\res
+com.tunemood.app-browser-1.4.0-34 C:\Users\khush\.gradle\caches\9.1.0\transforms\efb20a0af39f7c425b1e4eea9ad98fae\workspace\transformed\browser-1.4.0\res
+com.tunemood.app-customview-poolingcontainer-1.0.0-35 C:\Users\khush\.gradle\caches\9.1.0\transforms\f62eae29a69bab404bf66eb4f2be953a\workspace\transformed\customview-poolingcontainer-1.0.0\res
+com.tunemood.app-transition-1.2.0-36 C:\Users\khush\.gradle\caches\9.1.0\transforms\f7ff6eef9981472c625949755b16db8f\workspace\transformed\transition-1.2.0\res
+com.tunemood.app-pngs-37 C:\project\Tune mood Android\app\build\generated\res\pngs\debug
+com.tunemood.app-res-38 C:\project\Tune mood Android\app\build\generated\res\processDebugGoogleServices
+com.tunemood.app-resValues-39 C:\project\Tune mood Android\app\build\generated\res\resValues\debug
+com.tunemood.app-packageDebugResources-40 C:\project\Tune mood Android\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.tunemood.app-packageDebugResources-41 C:\project\Tune mood Android\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.tunemood.app-debug-42 C:\project\Tune mood Android\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.tunemood.app-debug-43 C:\project\Tune mood Android\app\src\debug\res
+com.tunemood.app-main-44 C:\project\Tune mood Android\app\src\main\res

@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Music note icon for TuneMood -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,28 L54,68 C52.5,67.4 50.8,67 49,67 C44.6,67 41,69.7 41,73 C41,76.3 44.6,79 49,79 C53.4,79 57,76.3 57,73 L57,42 L69,38 L69,58 C67.5,57.4 65.8,57 64,57 C59.6,57 56,59.7 56,63 C56,66.3 59.6,69 64,69 C68.4,69 72,66.3 72,63 L72,30 L54,28Z"/>
+</vector>

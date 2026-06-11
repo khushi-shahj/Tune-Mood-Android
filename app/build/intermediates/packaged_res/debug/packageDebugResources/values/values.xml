@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#1DB954</color>
+    <string name="app_name">TuneMood</string>
+    <string name="gcm_defaultSenderId" translatable="false">650728187658</string>
+    <string name="google_api_key" translatable="false">AIzaSyAzOJX9XLa2F0pFkdHBar221jga9J40HQY</string>
+    <string name="google_app_id" translatable="false">1:650728187658:android:c6d5666d430457991afcf3</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyAzOJX9XLa2F0pFkdHBar221jga9J40HQY</string>
+    <string name="google_storage_bucket" translatable="false">tunemood-android-1202c.firebasestorage.app</string>
+    <string name="project_id" translatable="false">tunemood-android-1202c</string>
+    <style name="Base.Theme.TuneMood" parent="Theme.Material3.DayNight.NoActionBar">
+        
+    </style>
+    <style name="Theme.TuneMood" parent="Base.Theme.TuneMood"/>
+</resources>

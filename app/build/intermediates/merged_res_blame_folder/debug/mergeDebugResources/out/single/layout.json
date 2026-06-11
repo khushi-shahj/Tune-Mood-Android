@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-mergeDebugResources-41:\\layout\\activity_player.xml",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\activity_player.xml"
+    },
+    {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-mergeDebugResources-41:\\layout\\item_song.xml",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\item_song.xml"
+    },
+    {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-mergeDebugResources-41:\\layout\\activity_profile.xml",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\activity_profile.xml"
+    },
+    {
+        "merged": "com.tunemood.app-mergeDebugResources-41:/layout/activity_main.xml",
+        "source": "com.tunemood.app-main-44:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.tunemood.app-mergeDebugResources-41:/layout/item_mood.xml",
+        "source": "com.tunemood.app-main-44:/layout/item_mood.xml"
+    },
+    {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-mergeDebugResources-41:\\layout\\item_mood.xml",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\item_mood.xml"
+    },
+    {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-mergeDebugResources-41:\\layout\\item_playlist_song.xml",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\item_playlist_song.xml"
+    },
+    {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-mergeDebugResources-41:\\layout\\activity_playlist.xml",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\activity_playlist.xml"
+    },
+    {
+        "merged": "com.tunemood.app-mergeDebugResources-41:/layout/item_song.xml",
+        "source": "com.tunemood.app-main-44:/layout/item_song.xml"
+    },
+    {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-mergeDebugResources-41:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-mergeDebugResources-41:\\layout\\activity_mood_songs.xml",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\activity_mood_songs.xml"
+    },
+    {
+        "merged": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-mergeDebugResources-41:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\khush\\.gradle\\daemon\\9.1.0\\com.tunemood.app-main-44:\\layout\\activity_main.xml"
+    }
+]
